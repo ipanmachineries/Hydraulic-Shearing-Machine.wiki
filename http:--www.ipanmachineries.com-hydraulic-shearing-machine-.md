@@ -1,1 +1,0 @@
-[http://www.ipanmachineries.com/hydraulic-shearing-machine/](http://www.ipanmachineries.com/hydraulic-shearing-machine/)
